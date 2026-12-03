@@ -97,7 +97,8 @@ ao_texture = ExtResource("2_enkse")
 
 [sub_resource type="Animation" id="Animation_ygsb1"]
 resource_name = "animation_ventiladorTeto"
-length = 0.13333334
+length = 2.9333334
+loop_mode = 1
 tracks/0/type = "rotation_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
@@ -122,9 +123,10 @@ mesh = SubResource("ArrayMesh_usrs8")
 surface_material_override/0 = SubResource("StandardMaterial3D_pme7y")
 
 [node name="ventiladorTeto_001" type="MeshInstance3D" parent="PROP_Ventilador" unique_id=1121982256]
-transform = Transform3D(0.9931724, -1.2483709e-07, -0.11665558, -8.742278e-08, -0.9999999, 3.258413e-07, -0.116655596, -3.1341824e-07, -0.9931723, 0, 3.3389115, 0)
+transform = Transform3D(0.99802667, -1.0770999e-07, -0.062790446, -8.742277e-08, -0.9999999, 3.2584128e-07, -0.06279045, -3.1970902e-07, -0.99802655, 0, 3.3389115, 0)
 mesh = SubResource("ArrayMesh_plms1")
 surface_material_override/0 = SubResource("StandardMaterial3D_v21wc")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="PROP_Ventilador" unique_id=936433089]
 libraries/ = SubResource("AnimationLibrary_kl8hb")
+autoplay = &"animation_ventiladorTeto"
