@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://b8a3j7wkj086s"]
+
+[ext_resource type="PackedScene" uid="uid://ls7pngccguu8" path="res://art/assets/old_computer.glb" id="1_fxa6l"]
+[ext_resource type="Script" uid="uid://dx8ol8a0mp0li" path="res://Scripts/computador.gd" id="1_x8vny"]
+[ext_resource type="PackedScene" uid="uid://clfay7p6m8wil" path="res://Scenes/PCControle.tscn" id="2_jfdb7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fxa6l"]
+size = Vector3(0.8366699, 0.76538086, 0.506897)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fxa6l"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_brotk"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jfdb7"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_brotk")
+emission_enabled = true
+emission_energy_multiplier = 4.7
+
+[node name="PCscene" type="StaticBody3D" unique_id=757331727]
+collision_layer = 4
+collision_mask = 5
+script = ExtResource("1_x8vny")
+
+[node name="Computador" parent="." unique_id=558087073 instance=ExtResource("1_fxa6l")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2108760445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15856934, 0.41110468, -0.013092041)
+shape = SubResource("BoxShape3D_fxa6l")
+
+[node name="PCScreen" type="MeshInstance3D" parent="." unique_id=728999462]
+transform = Transform3D(-0.0014023291, -1.007413, 6.71463e-16, 8.780208e-09, -3.0743078e-10, -0.17571259, 0.20086776, -0.007033108, 7.680642e-09, -0.25317094, 0.52058464, -0.014894918)
+mesh = SubResource("PlaneMesh_fxa6l")
+surface_material_override/0 = SubResource("StandardMaterial3D_jfdb7")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=560639590]
+size = Vector2i(640, 480)
+
+[node name="PCControler" parent="SubViewport" unique_id=594708593 instance=ExtResource("2_jfdb7")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=128070176]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.52230114, 0.50576407, 0)
+keep_aspect = 0
+projection = 1
+fov = 48.65751
+near = 0.006
