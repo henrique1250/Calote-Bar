@@ -1,11 +1,11 @@
-[gd_scene format=3 uid="uid://clfay7p6m8wil"]
+[gd_scene format=3 uid="uid://bnogmi75k15b6"]
 
-[ext_resource type="Texture2D" uid="uid://dmoj1ilj0cre8" path="res://art/texturas/papel-parede-windows.webp" id="1_dtgi3"]
-[ext_resource type="Script" uid="uid://bd7ci6ip2brxx" path="res://Scripts/pc_controle.gd" id="1_pelgs"]
-[ext_resource type="Texture2D" uid="uid://cikufmofx8h0m" path="res://art/texturas/cursor.png" id="2_pelgs"]
-[ext_resource type="Theme" uid="uid://bi54ign8ggomc" path="res://art/texturas/Classic95/Classic95.tres" id="4_5pbkf"]
-[ext_resource type="Script" path="res://Scenes/meta_counter_script.gd" id="4_ujjww"]
-[ext_resource type="Texture2D" uid="uid://boap6qs1j5qgl" path="res://art/texturas/pasta_icone.png" id="6_n2f7o"]
+[ext_resource type="Texture2D" path="res://art/texturas/papel-parede-windows.webp" id="1_dtgi3"]
+[ext_resource type="Script" path="res://Scripts/pc_controle.gd" id="1_pelgs"]
+[ext_resource type="Texture2D" path="res://art/texturas/cursor.png" id="2_pelgs"]
+[ext_resource type="Theme" path="res://art/texturas/Classic95/Classic95.tres" id="4_5pbkf"]
+[ext_resource type="Script" uid="uid://brkienvq8h2uo" path="res://Scenes/meta_counter_script.gd" id="4_ujjww"]
+[ext_resource type="Texture2D" path="res://art/texturas/pasta_icone.png" id="6_n2f7o"]
 [ext_resource type="Texture2D" uid="uid://dtn0usiqi7oxy" path="res://Assets/PROP_quadro_2_transferir (22).png" id="7_pq0i5"]
 
 [node name="PCControler" type="Control" unique_id=1597951448]
