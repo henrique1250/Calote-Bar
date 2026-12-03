@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b8a3j7wkj086s"]
 
-[ext_resource type="PackedScene" uid="uid://ls7pngccguu8" path="res://art/assets/old_computer.glb" id="1_fxa6l"]
 [ext_resource type="Script" uid="uid://dx8ol8a0mp0li" path="res://Scripts/computador.gd" id="1_x8vny"]
-[ext_resource type="PackedScene" uid="uid://clfay7p6m8wil" path="res://Scenes/PCControle.tscn" id="2_jfdb7"]
+[ext_resource type="PackedScene" uid="uid://bnogmi75k15b6" path="res://Scenes/PCControle.tscn" id="2_jfdb7"]
+[ext_resource type="PackedScene" uid="uid://bqbxnnqx1j32p" path="res://Assets/Computador/SCENE_computador.tscn" id="2_x8vny"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fxa6l"]
 size = Vector3(0.8366699, 0.76538086, 0.506897)
@@ -23,14 +23,15 @@ collision_layer = 4
 collision_mask = 5
 script = ExtResource("1_x8vny")
 
-[node name="Computador" parent="." unique_id=558087073 instance=ExtResource("1_fxa6l")]
+[node name="Node3D" parent="." unique_id=1719944563 instance=ExtResource("2_x8vny")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0.45904458)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2108760445]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15856934, 0.41110468, -0.013092041)
 shape = SubResource("BoxShape3D_fxa6l")
 
 [node name="PCScreen" type="MeshInstance3D" parent="." unique_id=728999462]
-transform = Transform3D(-0.0014023291, -1.007413, 6.71463e-16, 8.780208e-09, -3.0743078e-10, -0.17571259, 0.20086776, -0.007033108, 7.680642e-09, -0.25317094, 0.52058464, -0.014894918)
+transform = Transform3D(-0.0010785537, -1.0088843, 4.672628e-16, 6.7529977e-09, -3.0787975e-10, -0.122276224, 0.1544906, -0.0070433794, 5.3448646e-09, -0.17797966, 0.3237029, -0.013995875)
 mesh = SubResource("PlaneMesh_fxa6l")
 surface_material_override/0 = SubResource("StandardMaterial3D_jfdb7")
 
@@ -40,7 +41,7 @@ size = Vector2i(640, 480)
 [node name="PCControler" parent="SubViewport" unique_id=594708593 instance=ExtResource("2_jfdb7")]
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=128070176]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.52230114, 0.50576407, 0)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.44381148, 0.22733033, 0)
 keep_aspect = 0
 projection = 1
 fov = 48.65751

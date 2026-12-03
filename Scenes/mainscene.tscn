@@ -640,7 +640,7 @@ offset_bottom = 202.0
 text = "ESCOLHER"
 
 [node name="Panel2" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1689214509]
-modulate = Color(1, 1, 1, 0.99817085)
+modulate = Color(1, 1, 1, 0.9616511)
 z_index = -1
 layout_mode = 0
 offset_left = 169.08728
@@ -668,7 +668,7 @@ scale = Vector2(0.2, 0.19947544)
 texture = ExtResource("25_vamgo")
 
 [node name="Panel3" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=884635700]
-modulate = Color(1, 1, 1, 0.9963417)
+modulate = Color(1, 1, 1, 0.9233022)
 z_index = -2
 layout_mode = 0
 offset_left = 369.08728
@@ -696,7 +696,7 @@ offset_bottom = 202.5
 text = "ESCOLHER"
 
 [node name="Panel4" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1704902061]
-modulate = Color(1, 1, 1, 0.99451256)
+modulate = Color(1, 1, 1, 0.88495326)
 z_index = -3
 layout_mode = 0
 offset_left = 569.0873
@@ -1187,7 +1187,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.711499e-09, 0.9521104, -0.1
 shape = SubResource("CapsuleShape3D_qwd6u")
 
 [node name="PCscene" parent="." unique_id=757331727 instance=ExtResource("58_m58b1")]
-transform = Transform3D(-0.9149597, 0, -0.4035452, 0, 1, 0, 0.4035452, 0, -0.9149597, -3.5769563, 1.0913453, -1.8103986)
+transform = Transform3D(-0.8058044, 0, -0.59218186, 0, 1, 0, 0.59218186, 0, -0.8058044, -3.4796166, 1.2272267, -1.4593369)
 
 [connection signal="song_selected" from="NavigationRegion3D/MusicasJukebox/CarroselContainer" to="NavigationRegion3D/Jukebox/Jukebox" method="_on_carrosel_container_song_selected"]
 [connection signal="pressed" from="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control/Panel/Button" to="NavigationRegion3D/MusicasJukebox/CarroselContainer" method="_on_button_pressed"]
