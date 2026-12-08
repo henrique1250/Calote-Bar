@@ -7,15 +7,10 @@ var pode_interagir: bool = false
 var npc_dono: NpcGeneric = null
 
 func _ready() -> void:
-	input_event.connect(_on_input_event)
-	
 	if objeto_para_mostrar:
 		objeto_para_mostrar.visible = false
 	
 	npc_dono = _encontrar_npc_dono()
-	
-	EventBus.npc_iniciou_interacao.connect(_on_npc_iniciou_interacao)
-	EventBus.npc_finalizou_interacao.connect(_on_npc_finalizou_interacao)
 
 func _encontrar_npc_dono() -> NpcGeneric:
 	var atual: Node = self
@@ -26,24 +21,14 @@ func _encontrar_npc_dono() -> NpcGeneric:
 	push_warning("AreaCopo não encontrou um NpcGeneric como ancestral!")
 	return null
 
-func _on_npc_iniciou_interacao(npc: NpcGeneric) -> void:
-	if npc == npc_dono:
-		pode_interagir = true
-
-func _on_npc_finalizou_interacao(npc: NpcGeneric) -> void:
-	if npc == npc_dono:
-		pode_interagir = false
-		esconder_objeto()
-
-func _on_input_event(_camera: Node, event: InputEvent, _position: Vector3, _normal: Vector3, _shape_idx: int) -> void:
-	if not pode_interagir:
-		return
-	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+func interagir() -> void:
+	if pode_interagir:
 		abrir_minigame()
 
 func mostrar_objeto() -> void:
 	if objeto_para_mostrar:
 		objeto_para_mostrar.visible = true
+		pode_interagir = true
 		print("Objeto mostrado")
 	else:
 		print("Nenhum objeto configurado")

@@ -58,8 +58,8 @@ _data = {
 [sub_resource type="BoxShape3D" id="BoxShape3D_sw5lj"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_qsw3x"]
-height = 0.40567017
-radius = 0.19189453
+height = 0.23701477
+radius = 0.16357422
 
 [node name="Npctest" type="CharacterBody3D" unique_id=1672364990]
 script = ExtResource("1_piud4")
@@ -190,7 +190,7 @@ transform = Transform3D(0.3, 0, 0, 0, 0.2, 0, 0, 0, 0.3, -3.5762787e-07, -0.3734
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, -0.84096336, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AreaCopo" unique_id=1296865414]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.37342834, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45775604, 0)
 shape = SubResource("CylinderShape3D_qsw3x")
 
 [node name="Ui_Minigame_Cachaca" parent="AreaCopo" unique_id=1300220536 instance=ExtResource("18_piud4")]
