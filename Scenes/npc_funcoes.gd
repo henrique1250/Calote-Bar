@@ -176,7 +176,7 @@ func _on_interaction_timer_timeout() -> void:
 	
 	EventBus.npc_finalizou_interacao.emit(self)
 
-	if(!cachaca.game_win):
+	if(!cachaca.game_win && cachaca.minigame_ativado):
 		cachaca.falha()
 	
 	await get_tree().create_timer(2.0).timeout
