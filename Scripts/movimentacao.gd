@@ -6,6 +6,7 @@ class_name Player
 @onready var shape_cast_3d: ShapeCast3D = $Head/Camera3D/ShapeCast3D
 
 var MOUSE_SENS:float = 0.001
+@onready var ray_cast_3d: RayCast3D = $Head/RayCast3D
 
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
@@ -52,22 +53,16 @@ func _input(event: InputEvent) -> void:
 		
 		rotate_y(-event.relative.x * MOUSE_SENS)
 		
+func verificar_interacao() -> void:
+	if ray_cast_3d.is_colliding():
+		var objeto = ray_cast_3d.get_collider()
 		
-	if event is InputEventMouse:
-		if Input.is_action_just_pressed("Interact"):
-			if shape_cast_3d.is_colliding():
-				var collided = shape_cast_3d.get_collision_result()[0]["collider"]
-				if collided is PCStatic:
-					input_block = true
-					collided.on_toggle()
-	
+		if objeto and objeto.has_method("interagir"):
+			objeto.interagir()
 
-			
-			
-			
-		
-		
-		
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		verificar_interacao()
 		
 		
 		

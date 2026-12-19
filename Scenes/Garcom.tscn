@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dyk7s0wyqbbdu" path="res://art/Personagens/PersonagemPrincipal/PesonagemPrincipalTpose.fbx" id="1_a2h7e"]
 [ext_resource type="Script" uid="uid://dgd5b1acqp755" path="res://Scenes/garcom.gd" id="1_i4cmp"]
-[ext_resource type="Script" path="res://Scripts/movimentacao.gd" id="1_i4kk2"]
+[ext_resource type="Script" uid="uid://eag7lleqeme8" path="res://Scripts/movimentacao.gd" id="1_i4kk2"]
 [ext_resource type="Texture2D" uid="uid://bl2j2dpb0is3k" path="res://art/Personagens/PersonagemPrincipal/PesonagemPrincipalTpose.fbm/PeleGarcom.png" id="5_hyr2r"]
 [ext_resource type="Texture2D" uid="uid://dvuqn1sb0tmed" path="res://art/Personagens/PersonagemPrincipal/PesonagemPrincipalTpose.fbm/OlhoGarcomColor.png" id="6_i4cmp"]
 [ext_resource type="Texture2D" uid="uid://bw4wv3g3w5ubg" path="res://art/Personagens/PersonagemPrincipal/PesonagemPrincipalTpose.fbm/SobrancelhaGarcomColor.png" id="7_i4kk2"]
@@ -59,7 +59,7 @@ script = ExtResource("1_i4kk2")
 visible = false
 script = ExtResource("1_i4cmp")
 
-[node name="Skeleton3D" parent="PesonagemPrincipalTpose/OssoGarcom" parent_id_path=PackedInt32Array(1602572380, 198436927) index="0" unique_id=636853661]
+[node name="Skeleton3D" parent="PesonagemPrincipalTpose/OssoGarcom" parent_id_path=PackedInt32Array(1602572380, 568706060) index="0" unique_id=750587521]
 bones/1/rotation = Quaternion(-0.27095088, 0, 0, 0.9625932)
 bones/2/rotation = Quaternion(-0.22580469, 0, 0, 0.9741726)
 bones/3/rotation = Quaternion(-0.0019900645, -0.014445767, -0.8375002, 0.5462424)
@@ -109,7 +109,7 @@ bones/56/rotation = Quaternion(-0.017435707, 0.1707262, 0.25568843, 0.9514053)
 bones/57/rotation = Quaternion(0.33579427, 0.12835433, 0.15115257, 0.92082596)
 bones/58/rotation = Quaternion(0.004657642, -4.0040493e-07, -0.046069205, 0.9989274)
 
-[node name="Garcom" parent="PesonagemPrincipalTpose/OssoGarcom/Skeleton3D" index="0" unique_id=271570349]
+[node name="Garcom" parent="PesonagemPrincipalTpose/OssoGarcom/Skeleton3D" index="0" unique_id=1886345258]
 surface_material_override/0 = SubResource("StandardMaterial3D_wtsw0")
 surface_material_override/1 = SubResource("StandardMaterial3D_ffy7r")
 surface_material_override/2 = SubResource("StandardMaterial3D_540t3")
@@ -134,10 +134,10 @@ autoplay = &"Garcom/Encostado"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4710444, -0.41379768)
 current = true
 
-[node name="ShapeCast3D" type="ShapeCast3D" parent="Head/Camera3D" unique_id=1704390499]
-shape = SubResource("SphereShape3D_i4kk2")
+[node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=1844603057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.969388, 0)
 target_position = Vector3(0, 0, -2.5)
-collision_mask = 4
+collide_with_areas = true
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=445342013]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.80033195, -0.02834344)
