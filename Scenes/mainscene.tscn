@@ -707,7 +707,11 @@ offset_bottom = 202.0
 text = "ESCOLHER"
 
 [node name="Panel2" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1689214509]
-modulate = Color(1, 1, 1, 0.97291666)
+<<<<<<< HEAD
+modulate = Color(1, 1, 1, 0.9114223)
+=======
+modulate = Color(1, 1, 1, 0.99817085)
+>>>>>>> parent of 115c379 (atualizacao-pc)
 z_index = -1
 layout_mode = 0
 offset_left = 169.08728
@@ -735,7 +739,11 @@ scale = Vector2(0.2, 0.19947544)
 texture = ExtResource("25_vamgo")
 
 [node name="Panel3" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=884635700]
-modulate = Color(1, 1, 1, 0.9458333)
+<<<<<<< HEAD
+modulate = Color(1, 1, 1, 0.8228447)
+=======
+modulate = Color(1, 1, 1, 0.9963417)
+>>>>>>> parent of 115c379 (atualizacao-pc)
 z_index = -2
 layout_mode = 0
 offset_left = 369.08728
@@ -763,7 +771,11 @@ offset_bottom = 202.5
 text = "ESCOLHER"
 
 [node name="Panel4" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1704902061]
-modulate = Color(1, 1, 1, 0.91875)
+<<<<<<< HEAD
+modulate = Color(1, 1, 1, 0.734267)
+=======
+modulate = Color(1, 1, 1, 0.99451256)
+>>>>>>> parent of 115c379 (atualizacao-pc)
 z_index = -3
 layout_mode = 0
 offset_left = 569.0873
@@ -1263,6 +1275,19 @@ use_collision = true
 transform = Transform3D(6.928174, 0, 0, 0, 3.530574, 0, 0, 0, 1.4376178, 0.0014182329, 0.8003684, -4.009059)
 use_collision = true
 
+<<<<<<< HEAD
+=======
+[node name="Garcom" parent="." unique_id=609313992 instance=ExtResource("32_vamgo")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.5543642, -2.2215238)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Garcom" unique_id=1410510377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.711499e-09, 0.9521104, -0.11108661)
+shape = SubResource("CapsuleShape3D_qwd6u")
+
+[node name="PCscene" parent="." unique_id=757331727 instance=ExtResource("58_m58b1")]
+transform = Transform3D(-0.9149597, 0, -0.4035452, 0, 1, 0, 0.4035452, 0, -0.9149597, -3.5769563, 1.0913453, -1.8103986)
+
+>>>>>>> parent of 115c379 (atualizacao-pc)
 [connection signal="song_selected" from="NavigationRegion3D/MusicasJukebox/CarroselContainer" to="NavigationRegion3D/Jukebox/Jukebox" method="_on_carrosel_container_song_selected"]
 [connection signal="pressed" from="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control/Panel/Button" to="NavigationRegion3D/MusicasJukebox/CarroselContainer" method="_on_button_pressed"]
 [connection signal="pressed" from="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control/Panel2/Button" to="NavigationRegion3D/MusicasJukebox/CarroselContainer" method="_on_button_pressed"]
