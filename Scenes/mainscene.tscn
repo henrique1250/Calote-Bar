@@ -1,7 +1,10 @@
 [gd_scene format=4 uid="uid://vvmb851w8hmb"]
 
+[ext_resource type="Script" uid="uid://cgpneno017y35" path="res://Scenes/day system/game_clock.gd" id="1_c6e6j"]
 [ext_resource type="Texture2D" uid="uid://buf87c4vykob8" path="res://Assets/grid_grey.png" id="1_c35lc"]
+[ext_resource type="Script" uid="uid://c7ivixmsi5pey" path="res://Scenes/day system/day_manager.gd" id="2_ujmrm"]
 [ext_resource type="PackedScene" uid="uid://cws1nqstyrdbt" path="res://Scenes/mesa.tscn" id="3_a3v7h"]
+[ext_resource type="Script" uid="uid://cr7d04julu63m" path="res://Scenes/day system/day_hud.gd" id="3_p674s"]
 [ext_resource type="PackedScene" uid="uid://2fl6g234y15" path="res://Assets/mesa_bar_coca_skol.glb" id="3_wpqw8"]
 [ext_resource type="PackedScene" uid="uid://c2cirktl8j3ha" path="res://Scenes/sinuquinha.tscn" id="4_3p0ik"]
 [ext_resource type="PackedScene" uid="uid://cs08sskh8ugor" path="res://art/assets/mesa_coca.glb" id="4_epgqu"]
@@ -186,11 +189,41 @@ glow_enabled = true
 
 [node name="Node" type="Node3D" unique_id=1891772111]
 
+[node name="sistema de dia" type="Node" parent="." unique_id=1548651537]
+
+[node name="Game Clock" type="Node" parent="sistema de dia" unique_id=220658337]
+script = ExtResource("1_c6e6j")
+speed = 20.0
+
+[node name="Day Manager" type="Node" parent="sistema de dia" unique_id=683969275 node_paths=PackedStringArray("clock")]
+script = ExtResource("2_ujmrm")
+clock = NodePath("../Game Clock")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="sistema de dia" unique_id=1014855713 node_paths=PackedStringArray("day_manager")]
+script = ExtResource("3_p674s")
+day_manager = NodePath("../Day Manager")
+
+[node name="day_label" type="Label" parent="sistema de dia/CanvasLayer" unique_id=1490861925]
+offset_left = 901.0
+offset_top = 16.0
+offset_right = 941.0
+offset_bottom = 39.0
+
+[node name="time_label" type="Label" parent="sistema de dia/CanvasLayer" unique_id=2012510704]
+offset_left = 899.0
+offset_top = 61.0
+offset_right = 939.0
+offset_bottom = 84.0
+
 [node name="Opcoes" parent="." unique_id=1935843921 instance=ExtResource("33_k504k")]
 
 [node name="Botao Voltar Balcao" type="CanvasLayer" parent="." unique_id=482491482]
 
 [node name="Control" parent="Botao Voltar Balcao" unique_id=1704514351 instance=ExtResource("8_1o021")]
+offset_left = 15.000001
+offset_top = 97.000015
+offset_right = 14.903992
+offset_bottom = 96.76001
 metadata/_edit_use_anchors_ = true
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=73148972]
@@ -640,7 +673,7 @@ offset_bottom = 202.0
 text = "ESCOLHER"
 
 [node name="Panel2" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1689214509]
-modulate = Color(1, 1, 1, 0.99817085)
+modulate = Color(1, 1, 1, 0.97065973)
 z_index = -1
 layout_mode = 0
 offset_left = 169.08728
@@ -668,7 +701,7 @@ scale = Vector2(0.2, 0.19947544)
 texture = ExtResource("25_vamgo")
 
 [node name="Panel3" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=884635700]
-modulate = Color(1, 1, 1, 0.9963417)
+modulate = Color(1, 1, 1, 0.94131947)
 z_index = -2
 layout_mode = 0
 offset_left = 369.08728
@@ -696,7 +729,7 @@ offset_bottom = 202.5
 text = "ESCOLHER"
 
 [node name="Panel4" type="Panel" parent="NavigationRegion3D/MusicasJukebox/CarroselContainer/Control" unique_id=1704902061]
-modulate = Color(1, 1, 1, 0.99451256)
+modulate = Color(1, 1, 1, 0.91197914)
 z_index = -3
 layout_mode = 0
 offset_left = 569.0873
